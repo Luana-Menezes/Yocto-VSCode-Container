@@ -1,4 +1,4 @@
-# Yocto VSCode Container
+# Yocto VSCode Dev Container
 
 A minimal development environment for the Yocto Project using VS Code and containers, based on the Crops Docker image and Ubuntu.
 
